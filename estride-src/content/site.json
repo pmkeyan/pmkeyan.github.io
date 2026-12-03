@@ -1,0 +1,19 @@
+{
+  "name": "eStride",
+  "url": "https://pmkeyan.github.io/estride/",
+  "mail": "hello@example.com",
+  "city": "Chennai",
+  "timezone": "Asia/Kolkata",
+  "hours": { "days": [1, 2, 3, 4, 5], "open": 10, "close": 19 },
+  "headline": "We design, film, write and run marketing for brands that can't afford to look careless.",
+  "lead": "{count} in Chennai and the US. Regulated finance, healthcare, technology and e-commerce. One team from the first sketch to the numbers after launch.",
+  "askLabel": "Tell us what you need, in your own words.",
+  "askPlaceholder": "A launch video for our new SIP fund",
+  "examples": ["LinkedIn carousels every month", "Our Shopify sales dropped", "GA4 numbers don't match Ads", "Cold email to US CFOs"],
+  "steps": [
+    { "t": "Brief", "d": "You describe the outcome. We reply with scope, owner and date within one working day." },
+    { "t": "Daily stand-up", "d": "Every morning at 10 the team reviews every open task. Nothing waits a week for a status call." },
+    { "t": "Review in one thread", "d": "Each project has one place for files, feedback and approvals. Every version is kept." },
+    { "t": "Measure", "d": "After launch we report what moved, in numbers you can check yourself." }
+  ]
+}

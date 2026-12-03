@@ -1,0 +1,18 @@
+# Use when this folder becomes its own repository: every push builds, checks, and publishes to GitHub Pages.
+name: build-check-deploy
+on: { push: { branches: [main] }, workflow_dispatch: {} }
+permissions: { contents: read, pages: write, id-token: write }
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    environment: { name: github-pages }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node scripts/build.mjs
+      - run: node scripts/check.mjs
+      - run: node scripts/build.mjs --stress 300000 && node scripts/check.mjs dist-stress
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: dist }
+      - uses: actions/deploy-pages@v4

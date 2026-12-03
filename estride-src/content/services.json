@@ -1,0 +1,8 @@
+[
+  {"id":"design","name":"Design and video","summary":"Campaign creative, social carousels, brand systems, explainer and launch videos, motion.","keywords":"design video film reel motion carousel creative brand logo poster social linkedin instagram animation explainer launch ad banner deck"},
+  {"id":"copy","name":"Copywriting","summary":"Website and campaign copy, compliance-safe finance writing, newsletters, scripts.","keywords":"copy write writing words content blog newsletter script caption headline article compliance email"},
+  {"id":"seo","name":"SEO and paid search","summary":"Technical SEO, content plans, Google Ads and Shopping campaigns.","keywords":"seo google ranking search ads adwords ppc shopping keyword organic traffic visibility"},
+  {"id":"ecom","name":"E-commerce operations","summary":"Shopify and storefront setup, product feeds, catalogue upkeep, conversion fixes.","keywords":"shopify store ecommerce e-commerce product catalogue catalog feed merchant sales checkout cart woocommerce dropped"},
+  {"id":"data","name":"Analytics and tracking","summary":"GA4, tag setup, dashboards, reporting that reconciles across platforms.","keywords":"ga4 analytics tracking tag gtm dashboard report data numbers conversion attribution match metrics"},
+  {"id":"reach","name":"Outreach and research","summary":"Prospect lists, market research, cold email programmes.","keywords":"cold email outreach leads prospect list research scraping market cfo b2b lead generation"}
+]

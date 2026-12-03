@@ -1,15 +1,28 @@
 # eStride
 
-Seven-person marketing studio in Chennai, India, with a copywriter in the US.
-Clients: regulated finance, healthcare, technology and e-commerce, in India and the US.
+> Seven people in Chennai and the US. Regulated finance, healthcare, technology and e-commerce. One team from the first sketch to the numbers after launch.
+
+Contact: hello@example.com
+Location: Chennai, India. Studio hours 10:00 to 19:00, Asia/Kolkata, Monday to Friday.
 
 ## Services
-- Design and video: campaign creative, social carousels, brand systems, explainer and launch videos.
-- Copywriting: website and campaign copy, compliance-safe finance writing, newsletters, scripts.
-- SEO and paid search: technical SEO, content plans, Google Ads and Shopping.
-- E-commerce operations: Shopify setup, product feeds, catalogue upkeep, conversion fixes.
-- Analytics and tracking: GA4, tags, dashboards, reconciled reporting.
-- Outreach and research: prospect lists, market research, cold email.
+- [Design and video](https://pmkeyan.github.io/estride/services/design/): Campaign creative, social carousels, brand systems, explainer and launch videos, motion.
+- [Copywriting](https://pmkeyan.github.io/estride/services/copy/): Website and campaign copy, compliance-safe finance writing, newsletters, scripts.
+- [SEO and paid search](https://pmkeyan.github.io/estride/services/seo/): Technical SEO, content plans, Google Ads and Shopping campaigns.
+- [E-commerce operations](https://pmkeyan.github.io/estride/services/ecom/): Shopify and storefront setup, product feeds, catalogue upkeep, conversion fixes.
+- [Analytics and tracking](https://pmkeyan.github.io/estride/services/data/): GA4, tag setup, dashboards, reporting that reconciles across platforms.
+- [Outreach and research](https://pmkeyan.github.io/estride/services/reach/): Prospect lists, market research, cold email programmes.
 
-## How to start
-Send a brief from the "Start a brief" section of the site. Replies within one working day, Chennai time.
+## Recent work
+- 2026, Mutual fund house, India: Monthly LinkedIn carousels and investor explainers within SEBI disclosure rules
+- 2026, Wealth manager, US: "Second Opinion" video series, from script to final edit
+- 2026, AI marketing platform: Brand system, mascot campaign and product deck
+- 2026, Garden products brand, US: Newsletters, storefront revamp and Shopping feed clean-up
+- 2025, Health insurer, US: Sales incentive tool for the field team, built inside their email platform
+- 2025, Semiconductor company: GA4 and Ads tracking rebuilt so the two reports agree
+
+## How we work
+1. Brief: You describe the outcome. We reply with scope, owner and date within one working day.
+2. Daily stand-up: Every morning at 10 the team reviews every open task. Nothing waits a week for a status call.
+3. Review in one thread: Each project has one place for files, feedback and approvals. Every version is kept.
+4. Measure: After launch we report what moved, in numbers you can check yourself.
