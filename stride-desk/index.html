@@ -23,9 +23,9 @@ const u=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
 async function open_(p){const k0=await crypto.subtle.importKey("raw",new TextEncoder().encode(p),"PBKDF2",false,["deriveKey"]);
 const k=await crypto.subtle.deriveKey({name:"PBKDF2",salt:u(D.s),iterations:D.n,hash:"SHA-256"},k0,{name:"AES-GCM",length:256},false,["decrypt"]);
 const h=new TextDecoder().decode(await crypto.subtle.decrypt({name:"AES-GCM",iv:u(D.i)},k,u(D.c)));
-try{sessionStorage.setItem("sd-pw",p)}catch(x){}document.open();document.write(h);document.close()}
+try{sessionStorage.setItem("sd-pw",p)}catch(x){}const fr=document.createElement("iframe");fr.title="Stride Desk";fr.style.cssText="position:fixed;inset:0;width:100%;height:100%;border:0;background:#fff";fr.srcdoc=h;document.body.innerHTML="";document.body.style.cssText="margin:0;background:#fff";document.body.appendChild(fr);document.title="Stride Desk"}
 const pwI=document.getElementById("pw"),eye=document.getElementById("eye");eye.addEventListener("click",()=>{const s=pwI.type==="password";pwI.type=s?"text":"password";eye.setAttribute("aria-pressed",s);eye.setAttribute("aria-label",s?"Hide password":"Show password");document.getElementById("sl").style.display=s?"":"none";pwI.focus()});
-document.getElementById("f").addEventListener("submit",async ev=>{ev.preventDefault();const e=document.getElementById("e");e.textContent="Checking…";
+document.getElementById("f").addEventListener("submit",async ev=>{ev.preventDefault();const e=document.getElementById("e");e.textContent="Opening…";
 try{await open_(document.getElementById("pw").value)}catch(x){e.textContent="Wrong password. Try again."}});
 try{const s=sessionStorage.getItem("sd-pw");if(s)open_(s).catch(()=>sessionStorage.removeItem("sd-pw"))}catch(x){}
 </script></body></html>
