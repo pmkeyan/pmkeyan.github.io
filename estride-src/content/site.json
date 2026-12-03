@@ -1,7 +1,7 @@
 {
   "name": "eStride",
   "url": "https://pmkeyan.github.io/estride/",
-  "mail": "hello@example.com",
+  "mail": "karthik@thestride.agency",
   "city": "Chennai",
   "timezone": "Asia/Kolkata",
   "hours": { "days": [1, 2, 3, 4, 5], "open": 10, "close": 19 },
